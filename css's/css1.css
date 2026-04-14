@@ -1,0 +1,146 @@
+/* ====== ESTILO GENERAL ====== */
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: #0f0e0e; /* negro cálido */
+    color: #ececec;
+    margin: 0;
+    padding: 0;
+}
+
+/* ====== HEADER ====== */
+.password-header {
+    text-align: center;
+    padding: 25px;
+    border-bottom: 1px solid rgba(150, 0, 40, 0.4);
+    background: #1b0f13; /* burdeos muy oscuro */
+}
+
+/* ====== TÍTULO ====== */
+.password-header h1 {
+    color: #e4c7c3; 
+    text-shadow: 0 0 8px rgba(150, 0, 40, 0.5);
+    margin-bottom: 15px;
+}
+
+/* ====== BOTONES ====== */
+button {
+    background: #800020; /* tonos vino / bordó */
+    color: #fff;
+    border: 1px solid #b33951;
+    padding: 10px 18px;
+    margin: 6px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background: #a11638;
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(180, 40, 80, 0.6);
+}
+
+/* Botón de copiar columna */
+.copiar {
+    background: #550014;
+}
+
+/* ====== INPUT ====== */
+input {
+    background: #1a0d11;
+    color: #ffdcdc;
+    border: 1px solid #80344b;
+    padding: 8px;
+    margin: 6px;
+    font-size: 16px;
+    border-radius: 4px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #d35a74;
+    box-shadow: 0 0 6px rgba(220, 70, 110, 0.7);
+}
+
+/* ====== TABLA ====== */
+#tabla-historial {
+    width: 90%;
+    margin: 25px auto;
+    border-collapse: collapse;
+    background: #1b0f13;
+    border: 1px solid #702538;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+#tabla-historial th,
+#tabla-historial td {
+    padding: 12px;
+    border: 1px solid #531c29;
+    text-align: center;
+}
+
+#tabla-historial th {
+    background: #731b31;
+    color: #ffe4e2;
+    font-size: 15px;
+}
+
+/* filas */
+#tabla-historial tbody tr:nth-child(even) {
+    background: #140a0d;
+}
+#tabla-historial tbody tr:hover {
+    background: rgba(170, 40, 80, 0.25);
+    transition: .2s;
+}
+
+/* ====== TOASTS ====== */
+#notificaciones {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    z-index: 9999;
+}
+
+.toast {
+    padding: 12px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #fff;
+    opacity: 0;
+    transform: translateX(20px);
+    transition: opacity .3s ease, transform .3s ease;
+}
+
+/* tipos de mensajes */
+.toast.exito {
+    background: #5e0d26;
+    border-left: 4px solid #d23c64;
+}
+
+.toast.error {
+    background: #7a001e;
+    border-left: 4px solid #ff4b4b;
+}
+
+.toast.info {
+    background: #3f0f1c;
+    border-left: 4px solid #c27f9e;
+}
+
+.toast.warning {
+    background: #7c3d2d;
+    border-left: 4px solid #ff9e40;
+}
+
+/* ====== TÍTULO DEL HISTORIAL ====== */
+h2 {
+    margin-top: 30px;
+    color: #e6b7b7;
+    text-shadow: 0 0 5px rgba(130, 0, 40, 0.4);
+}
