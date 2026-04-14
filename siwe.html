@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contraseñas seguras</title>
+    <link rel="stylesheet" href="password.css">
+</head>
+
+
+<body>
+    <div class="password-header" id="passwordHeader">
+        <script src="delete.js"></script>
+        <h1>Generador de contraseñas</h1>
+        <button onclick="generarPassword()">Generar Contraseña</button>
+        <input type="number" id="longitud" placeholder="Longitud" min="4" max="64" value="12">
+        <button onclick="longitudrandom()">Generar con longitud aleatoria</button>
+        <button onclick="borrarHistorial()">Borrar Historial</button>
+        <button onclick="borrarUltimoregistro()">Borrar ultima contraseña</button>
+
+    </div>
+
+    <!-- <div class="password-box" id="passwordBox">Tu contraseña deberia de aparecer aqui</div> -->
+    <div id="notificaciones"></div>
+    <div class="historial-container">
+        <h2 style="text-align: center;">Historial de contraseñas generadas</h2>
+        <table id="tabla-historial" border="">
+            <thead>
+                <tr>
+                    <th>Contraseña</th>
+                    <th>Longitud</th>
+                    <th>Hora</th>
+                    
+                </tr>
+            </thead>
+            <tbody id="tbody-historial"></tbody>
+        </table>
+    </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
